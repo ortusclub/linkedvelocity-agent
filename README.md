@@ -1,5 +1,7 @@
 # LinkedVelocity agent example
 
+[![mcptry](https://mcptry.com/badge/com.linkedvelocity/linkedin-account-rental)](https://mcptry.com/servers/com.linkedvelocity/linkedin-account-rental)
+
 Rent LinkedIn accounts from an AI agent — no website, no browser.
 
 - **MCP endpoint:** `https://linkedvelocity.com/api/mcp` (Streamable HTTP)

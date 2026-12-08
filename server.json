@@ -3,7 +3,7 @@
   "name": "com.linkedvelocity/linkedin-account-rental",
   "title": "LinkedVelocity",
   "description": "Rent pre-warmed LinkedIn accounts for outreach: match by requirements, pay in USDC, get access.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://linkedvelocity.com/developer",
   "remotes": [
     {
@@ -18,5 +18,18 @@
         }
       ]
     }
-  ]
+  ],
+  "icons": [
+    {
+      "src": "https://linkedvelocity.com/linkedvelocity-mark.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ortusclub/linkedvelocity-agent",
+    "source": "github"
+  }
 }
