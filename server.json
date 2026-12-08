@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.linkedvelocity/linkedin-account-rental",
+  "title": "LinkedVelocity",
+  "description": "Rent pre-warmed LinkedIn accounts for outreach: match by requirements, pay in USDC, get access.",
+  "version": "1.0.0",
+  "websiteUrl": "https://linkedvelocity.com/developer",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://linkedvelocity.com/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <API key> from POST https://linkedvelocity.com/api/agent/signup. Not needed for tools/list or match_accounts.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
